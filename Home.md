@@ -12,3 +12,6 @@ Welcome to the school wiki!
     dataList: []
   }
 ```
+##返回参数说明
+* errCode: 0--登录成功 1--用户不存在 2--用户密码错误 
+* dataList: 当errCode:0时返回用户的信息
