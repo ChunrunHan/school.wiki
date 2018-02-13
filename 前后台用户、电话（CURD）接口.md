@@ -77,6 +77,15 @@
    role: role
 }
 ```
+# 根据用户名查询用户
+> get /school/user/search/name/:username/:page/:size
+## 返回数据参考获取用户
+
+# 根据用户角色查询用户
+> get /school/user/search/role/:userrole/:page/:size
+## 返回数据参考获取用户
+
+
 # 新增电话
 > POST /school/phone/add
 ## 上传数据
